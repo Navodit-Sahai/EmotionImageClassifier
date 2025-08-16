@@ -1,0 +1,21 @@
+# Ignore virtual environments
+cvenv/
+venv/
+.env/
+.venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore large binaries
+*.dll
+*.pyd
+*.so
+
+# Ignore model checkpoints / weights
+*.h5
+*.ckpt
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
